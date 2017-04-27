@@ -1,1 +1,1 @@
-Welcome to the browserLog wiki!
+我的Wiki
