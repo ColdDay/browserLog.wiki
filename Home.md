@@ -1,2 +1,3 @@
-1、select标签在安卓和ios上表现区别很大
-2、h5媒体播放标签，ios不支持自动播放，预加载对ios也不好使，点击播放才会开始加载
+# 工作中遇到的问题记录
+> ### 1.  img标签爆裂图或者无图片时浏览器默认边框
+> 在图片资源没有加载之前设置一个base64透明图，`<img class="my-icon" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="></img>`,这样要比1像素透明图要减少一个网络请求
